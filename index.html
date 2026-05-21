@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Gestión Organizacional</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+        }
+
+        header {
+            background: #ff2e63;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header h3 {
+            margin: 5px 0 0 0;
+            font-weight: normal;
+        }
+
+        /* MENÚ */
+        nav {
+            background: #ff2e63;
+            padding: 15px;
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        /* SUBMENÚ QUIÉNES SOMOS */
+        .submenu {
+            display: none;
+            background: #ff2e63;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            width: 400px;
+            position: absolute;
+            top: 120px;
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .submenu p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        /* MODAL */
+        .modal-bg {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal {
+            background: white;
+            padding: 25px;
+            width: 350px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .close-btn {
+            background: #ff2e63;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            margin-top: 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* HERO estilo PedidosYa */
+.hero {
+    background: linear-gradient(135deg, #ff2e63, #ff6f91);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 0;
+    font-weight: 900;
+}
+
+.hero h3 {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+<header class="hero">
+    <div class="hero-content">
+
+    </div>
+</header>
+
+
+    <!-- MENÚ -->
+    <nav>
+        <a onclick="toggleSubmenu()">¿Quiénes somos?</a>
+<a onclick="toggleSubmenu1()">Érase una vez</a>
+<a onclick="toggleSubmenu2()">Modelos de Gestión</a>
+<a onclick="toggleSubmenu3()">Cultura organizacional y bienestar</a>
+<a onclick="toggleSubmenu4()">Propuesta de intervención</a>
+<a onclick="toggleSubmenu5()">Consideraciones finales y prospectiva</a>
+
+    </nav>
+
+    <!-- SUBMENÚ QUIÉNES SOMOS -->
+    <div class="submenu" id="submenu">
+        <p>Ligeia Beker</p>
+        <p>Mariangel Catalá</p>
+        <p>Edith Marena Chong Cevallos</p>
+        <p>Natalia Ferreyra</p>
+        <p>Paloma García Petre</p>
+        <p> Natalie Marlene Manduci</p>
+        <p>Jennifer Spósito</p>
+        <img src="siete.jpeg" alt="Equipo" width="100%">
+    </div>
+<!-- SUBMENÚ ÉRASE UNA VEZ -->
+<div class="submenu" id="submenu1">
+    <p>1. ejemplo 1</p>
+    <p>2. ejemplo 1</p>
+    <p>3. ejemplo 1</p>
+    <p>4. ejemplo 1</p>
+    <p>5. ejemplo 1</p>
+    <p>6. ejemplo 1</p>
+</div>
+
+<!-- SUBMENÚ MODELOS DE GESTIÓN -->
+<div class="submenu" id="submenu2">
+    <p>1. ejemplo 2</p>
+    <p>2. ejemplo 2</p>
+    <p>3. ejemplo 1</p>
+    <p>4. ejemplo 1</p>
+    <p>5. ejemplo 1</p>
+    <p>6. ejemplo 1</p>
+</div>
+
+<!-- SUBMENÚ CULTURA ORGANIZACIONAL -->
+<div class="submenu" id="submenu3">
+    <p>1. ejemplo 3</p>
+    <p>2. ejemplo 3</p>
+    <p>3. ejemplo 1</p>
+    <p>4. ejemplo 1</p>
+    <p>5. ejemplo 1</p>
+    <p>6. ejemplo 3</p>
+</div>
+
+<!-- SUBMENÚ PROPUESTA DE INTERVENCIÓN -->
+<div class="submenu" id="submenu4">
+    <p>1. ejemplo 4</p>
+    <p>2. ejemplo 1</p>
+    <p>3. ejemplo 1</p>
+    <p>4. ejemplo 4</p>
+    <p>5. ejemplo 1</p>
+    <p>6. ejemplo 4</p>
+</div>
+
+<!-- SUBMENÚ CONSIDERACIONES FINALES -->
+<div class="submenu" id="submenu5">
+    <p>1. ejemplo 5</p>
+    <p>2. ejemplo 1</p>
+    <p>3. ejemplo 1</p>
+    <p>4. ejemplo 5</p>
+    <p>5. ejemplo 1</p>
+    <p>6. ejemplo 5</p>
+</div>
+
+    <!-- MODAL -->
+    <div class="modal-bg" id="modal-bg">
+        <div class="modal">
+            <h2 id="modal-titulo"></h2>
+            <p id="modal-texto"></p>
+            <button class="close-btn" onclick="cerrarModal()">Cerrar</button>
+        </div>
+    </div>
+
+    <script>
+        function toggleSubmenu() {
+            const submenu = document.getElementById("submenu");
+            submenu.style.display = submenu.style.display === "block" ? "none" : "block";
+        }
+
+        function abrirModal(titulo) {
+            document.getElementById("modal-titulo").innerText = titulo;
+
+            const lorem50 = "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.";
+
+            document.getElementById("modal-texto").innerText = lorem50;
+
+            document.getElementById("modal-bg").style.display = "flex";
+        }
+
+        function cerrarModal() {
+            document.getElementById("modal-bg").style.display = "none";
+        }
+        function toggleSubmenu1() {
+    document.getElementById("submenu1").style.display =
+        document.getElementById("submenu1").style.display === "block" ? "none" : "block";
+}
+
+function toggleSubmenu2() {
+    document.getElementById("submenu2").style.display =
+        document.getElementById("submenu2").style.display === "block" ? "none" : "block";
+}
+
+function toggleSubmenu3() {
+    document.getElementById("submenu3").style.display =
+        document.getElementById("submenu3").style.display === "block" ? "none" : "block";
+}
+
+function toggleSubmenu4() {
+    document.getElementById("submenu4").style.display =
+        document.getElementById("submenu4").style.display === "block" ? "none" : "block";
+}
+
+function toggleSubmenu5() {
+    document.getElementById("submenu5").style.display =
+        document.getElementById("submenu5").style.display === "block" ? "none" : "block";
+}
+
+    </script>
+<img src="./uuu.jpeg" alt="">
+</body>
+</html>
